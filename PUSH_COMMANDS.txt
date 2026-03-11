@@ -1,0 +1,102 @@
+═══════════════════════════════════════════════════════════════════════════════
+                    PUSH TO GITHUB - EXACT COMMANDS
+═══════════════════════════════════════════════════════════════════════════════
+
+STEP 1: GET GITHUB PERSONAL ACCESS TOKEN
+─────────────────────────────────────────
+
+1. Go to: https://github.com/settings/tokens
+2. Click "Generate new token (classic)"
+3. Name: "Netflix Recommendation System"
+4. Select scope: ✅ repo
+5. Click "Generate token"
+6. COPY THE TOKEN
+
+
+STEP 2: RUN THESE COMMANDS
+──────────────────────────
+
+Replace <YOUR_TOKEN> with your actual token from Step 1
+
+Command 1 - Set remote URL:
+───────────────────────────
+git remote set-url origin https://<YOUR_TOKEN>@github.com/somyaaawas/Movie-review.git
+
+
+Command 2 - Push to GitHub:
+───────────────────────────
+git push -u origin main
+
+
+STEP 3: VERIFY
+──────────────
+
+Visit: https://github.com/somyaaawas/Movie-review
+
+You should see all files uploaded!
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+EXAMPLE (with fake token):
+──────────────────────────
+
+git remote set-url origin https://ghp_1234567890abcdefghijklmnopqrstuvwxyz@github.com/somyaaawas/Movie-review.git
+git push -u origin main
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+TROUBLESHOOTING:
+────────────────
+
+If you get "Authentication failed":
+  • Make sure token has 'repo' scope
+  • Token should start with 'ghp_'
+  • Don't include angle brackets < >
+
+If you get "Repository not found":
+  • Check repository URL is correct
+  • Make sure repository exists on GitHub
+  • Verify you have access
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+WHAT GETS PUSHED:
+─────────────────
+
+✅ All Python files
+✅ All documentation
+✅ Configuration files
+✅ requirements.txt
+✅ .gitignore
+✅ .env.example
+
+❌ Large files (in .gitignore):
+  • dataset/ (CSV files)
+  • *.pkl (model files)
+  • venv/ (virtual environment)
+  • .env (sensitive data)
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+AFTER PUSHING:
+──────────────
+
+1. Repository is on GitHub
+2. Code is backed up
+3. Ready for portfolio
+4. Can share with others
+5. Can deploy from GitHub
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+Questions? See:
+  • GITHUB_PUSH_INSTRUCTIONS.md - Detailed guide
+  • DEPLOYMENT_READY.md - Deployment options
+  • README.md - Full documentation
+
+═══════════════════════════════════════════════════════════════════════════════
